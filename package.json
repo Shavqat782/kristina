@@ -1,0 +1,29 @@
+{
+  "name": "cynology-bot",
+  "version": "1.0.0",
+  "description": "Educational Telegram bot for cynology",
+  "main": "dist/telegram-bot.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/telegram-bot.js",
+    "dev": "ts-node src/telegram-bot.ts"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "better-sqlite3": "^11.9.0",
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.3"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.11.30"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  }
+}
